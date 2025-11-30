@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Wholesaler's University Mentorship</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: '#C5E26A',
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-black text-white min-h-screen">
+  <div class="max-w-5xl mx-auto px-4 py-10 md:py-16">
+    <!-- HERO -->
+    <header class="text-center mb-10 md:mb-14">
+      <p class="text-xs font-semibold tracking-[0.2em] uppercase text-brand mb-2">
+        Now accepting applications
+      </p>
+      <h1 class="text-2xl md:text-3xl font-semibold mb-3">
+        Wholesaler's University Mentorship
+      </h1>
+      <p class="text-sm md:text-base text-white/80 max-w-2xl mx-auto">
+        Learn the exact wholesaling systems, scripts, and strategies I use in my own business so you can
+        start closing real deals and build the freedom you&apos;ve been working for.
+      </p>
+    </header>
+
+    <!-- BULLETS + BUTTON -->
+    <section class="mb-12 md:mb-16">
+      <ul class="mt-4 space-y-2 text-center">
+        <li class="flex items-center justify-center gap-2">
+          <span
+            class="mt-1 h-4 w-4 rounded-full bg-black/60 border border-brand/60 flex items-center justify-center text-[10px] text-brand flex-shrink-0"
+          >✓</span>
+          <span>Live coaching and real scripts you can use the same day.</span>
+        </li>
+        <li class="flex items-center justify-center gap-2">
+          <span
+            class="mt-1 h-4 w-4 rounded-full bg-black/60 border border-brand/60 flex items-center justify-center text-[10px] text-brand flex-shrink-0"
+          >✓</span>
+          <span>Virtual wholesaling systems so you can do deals in any market.</span>
+        </li>
+        <li class="flex items-center justify-center gap-2">
+          <span
+            class="mt-1 h-4 w-4 rounded-full bg-black/60 border border-brand/60 flex items-center justify-center text-[10px] text-brand flex-shrink-0"
+          >✓</span>
+          <span>Supportive and Private community with like minded individuals.</span>
+        </li>
+      </ul>
+
+      <div class="mt-6 flex justify-center">
+        <button
+          class="inline-flex items-center justify-center rounded-full bg-brand px-8 py-3 text-sm md:text-base font-semibold text-black shadow-lg shadow-brand/40 hover:bg-lime-300 transition"
+          onclick="openModal()"
+        >
+          Yes , I want to learn more!
+        </button>
+      </div>
+    </section>
+
+    <!-- ABOUT + THEN/NOW -->
+    <section class="mt-8 md:mt-10">
+      <div class="mx-auto max-w-5xl border border-white/10 bg-white/5 rounded-2xl p-6 md:p-8 backdrop-blur-sm">
+        <div class="flex flex-col lg:flex-row gap-8 items-start">
+          <!-- Story Text -->
+          <div class="flex-1">
+            <div class="text-xs font-semibold tracking-[0.2em] uppercase text-brand mb-2">
+              About Me
+            </div>
+            <h2 class="text-xl md:text-2xl font-semibold mb-3">
+              From Broke E-5 to a Six-Figure Wholesaling Business
+            </h2>
+            <p class="text-sm md:text-base text-white/80 leading-relaxed mb-3">
+              Hey, my name is Salvador. I&apos;m a veteran, and just like you, I knew I was meant for more.
+              I was an E-5, working crazy hours, always on call, and still broke. The paycheck hit,
+              the bills hit harder, and I remember thinking, &quot;There&apos;s no way this is what the rest
+              of my life is supposed to look like.&quot; You probably know exactly what I mean.
+            </p>
+            <p class="text-sm md:text-base text-white/80 leading-relaxed mb-3">
+              So I started looking for a way out. I tried all the side hustles… dropshipping, Amazon,
+              crypto, stocks — you name it, I probably tried it. And I failed at all of them. None of it
+              felt real, and nothing was consistent enough to actually change my life.
+            </p>
+            <p class="text-sm md:text-base text-white/80 leading-relaxed mb-3">
+              Then I came across <span class="font-semibold">real estate wholesaling</span> — getting properties
+              under contract and assigning those contracts to investors, without needing huge down payments,
+              perfect credit, or a VA loan.
+            </p>
+            <p class="text-sm md:text-base text-white/80 leading-relaxed mb-3">
+              I didn&apos;t know what to expect at first, but after my first wholesale deal, I was hooked.
+              I saw real money hit my account from a skill I could actually repeat. I kept going, learned how
+              to find better deals, talk to sellers the right way, and build a pipeline. One deal turned into
+              a second, then a third… and eventually into a real business.
+            </p>
+            <p class="text-sm md:text-base text-white/80 leading-relaxed mb-3">
+              Today, wholesaling is no longer a &quot;side hustle&quot; for me — it&apos;s how I create freedom
+              and options. <span class="font-semibold">My wholesaling business now does over $100,000 a month</span>,
+              and I don&apos;t have to depend on overtime, hope for a promotion, or wait on someone else to tell me
+              what I&apos;m worth.
+            </p>
+            <p class="text-sm md:text-base text-white/80 leading-relaxed">
+              That&apos;s why I built <span class="font-semibold">Wholesaler&apos;s University</span> — to give other
+              service members, vets, and driven people the same blueprint I wish I had when I was stuck as a broke E-5.
+              Inside the mentorship, I show you the exact systems, scripts, and strategies I use so you can start closing
+              deals, take care of your family, and build the kind of freedom we all thought we&apos;d have after serving.
+            </p>
+          </div>
+
+          <!-- Then / Now Photos -->
+          <div class="w-full lg:w-64 flex flex-col gap-4">
+            <div class="flex flex-col sm:flex-row lg:flex-col gap-4">
+              <!-- THEN -->
+              <div class="relative w-full sm:w-1/2 lg:w-full h-64 rounded-2xl overflow-hidden border border-brand/60 bg-black/60">
+                <img
+                  src="/then.jpg"
+                  alt="Then - Salvador in uniform"
+                  class="w-full h-full object-cover"
+                />
+                <div class="absolute top-2 left-2 bg-black/80 px-3 py-1 rounded-full text-xs font-semibold tracking-wide text-white border border-white/20">
+                  Then
+                </div>
+              </div>
+
+              <!-- NOW -->
+              <div class="relative w-full sm:w-1/2 lg:w-full h-64 rounded-2xl overflow-hidden border border-brand/60 bg-black/60">
+                <img
+                  src="/now.jpg"
+                  alt="Now - Salvador today"
+                  class="w-full h-full object-cover"
+                />
+                <div class="absolute top-2 left-2 bg-brand/90 text-black px-3 py-1 rounded-full text-xs font-semibold tracking-wide border border-black/20">
+                  Now
+                </div>
+              </div>
+            </div>
+            <p class="text-xs text-white/60 leading-relaxed">
+              From active duty and broke E-5 to running a six-figure-per-month wholesaling business —
+              my goal is to show you the real, repeatable path so you don&apos;t waste years guessing.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- MODAL -->
+  <div
+    id="leadModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70"
+    onclick="overlayClick(event)"
+  >
+    <div class="bg-zinc-950 border border-brand/40 rounded-2xl p-6 md:p-7 w-full max-w-md mx-4 relative">
+      <button
+        class="absolute top-3 right-3 text-zinc-400 hover:text-white text-xl leading-none"
+        onclick="closeModal()"
+        aria-label="Close form"
+      >
+        &times;
+      </button>
+
+      <h2 class="text-lg md:text-xl font-semibold mb-2 text-center">
+        Apply to Work With Us
+      </h2>
+      <p class="text-sm text-zinc-200 text-center mb-4">
+        Fill in your information below to schedule a call to see if we&apos;re a good fit to work together.
+      </p>
+
+      <form class="space-y-3">
+        <div>
+          <label for="name" class="block text-xs font-medium mb-1">Full Name</label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            required
+            class="w-full rounded-lg border border-zinc-700 bg-black/60 px-3 py-2 text-sm outline-none focus:border-brand"
+            placeholder="Enter your full name"
+          />
+        </div>
+
+        <div>
+          <label for="email" class="block text-xs font-medium mb-1">Email</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            required
+            class="w-full rounded-lg border border-zinc-700 bg-black/60 px-3 py-2 text-sm outline-none focus:border-brand"
+            placeholder="Enter your best email"
+          />
+        </div>
+
+        <div>
+          <label for="phone" class="block text-xs font-medium mb-1">Phone Number</label>
+          <input
+            id="phone"
+            name="phone"
+            type="tel"
+            required
+            class="w-full rounded-lg border border-zinc-700 bg-black/60 px-3 py-2 text-sm outline-none focus:border-brand"
+            placeholder="Enter your phone number"
+          />
+        </div>
+
+        <div>
+          <label for="goals" class="block text-xs font-medium mb-1">
+            What are your goals over the next 6–12 months?
+          </label>
+          <textarea
+            id="goals"
+            name="goals"
+            rows="4"
+            class="w-full rounded-lg border border-zinc-700 bg-black/60 px-3 py-2 text-sm outline-none focus:border-brand resize-y"
+            placeholder="Share your goals for the next 6–12 months."
+          ></textarea>
+        </div>
+
+        <button
+          type="submit"
+          class="w-full mt-2 rounded-full bg-brand px-4 py-2.5 text-sm font-semibold text-black hover:bg-lime-300 transition shadow-lg shadow-brand/40"
+        >
+          Submit Application
+        </button>
+
+        <p class="text-[11px] text-zinc-400 mt-3 text-left indent-4">
+          DISCLAIMER: Individuals Results May Vary
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function openModal() {
+      const m = document.getElementById('leadModal');
+      if (m) m.classList.remove('hidden');
+      if (m) m.classList.add('flex');
+    }
+
+    function closeModal() {
+      const m = document.getElementById('leadModal');
+      if (m) {
+        m.classList.add('hidden');
+        m.classList.remove('flex');
+      }
+    }
+
+    function overlayClick(e) {
+      if (e.target.id === 'leadModal') {
+        closeModal();
+      }
+    }
+  </script>
+</body>
+</html>
